@@ -3,33 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Контакты</title>
-    <meta name="description" content="Контакты: email, GitHub и форма связи.">
+    <title>Контакты — магазин пирсинг-украшений</title>
+    <meta name="description" content="Контакты магазина пирсинг-украшений: электронная почта, профиль GitHub и информация для связи по подбору украшений.">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <img src="images/image.jpg" alt="Логотип учебного сайта" width="60" height="60">
-        <nav>
-            <a href="index.html">Главная</a>
-            <a href="about.html">О себе</a>
-            <a href="contacts.html">Контакты</a>
-        </nav>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <!-- Замени путь на своё фото логотипа, например: images/logo.jpg -->
+                <img src="images/image.jpg" alt="Логотип магазина пирсинг-украшений" width="56" height="56">
+                <span>PIERCE &amp; FORM</span>
+            </a>
+            <nav class="nav" aria-label="Основная навигация">
+                <a href="index.html">Главная</a>
+                <a href="jewelry.html">Украшения</a>
+                <a class="active" href="contacts.html">Контакты</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>Контакты</h1>
-        <p>Связаться со мной можно по следующим контактам.</p>
+    <main class="container">
+        <section class="page-intro">
+            <h1>Контакты</h1>
+            <p>Связаться по вопросам подбора пирсинг-украшений, размеров и учебного проекта можно любым удобным способом ниже.</p>
+        </section>
 
-        <h2>Электронная почта</h2>
-        <p>Email: al.denisuk@mail.ru</p>
+        <section class="section">
+            <h2>Электронная почта</h2>
+            <p>Напиши нам, если нужна помощь с выбором длины лабрета, диаметра кольца или уточнение наличия: <strong>al.denisuk@mail.ru</strong>.</p>
 
-        <h2>GitHub</h2>
-        <p>Профиль: github.com/pipqqgvy</p>
+            <h2>GitHub</h2>
+            <p>Исходный код проекта и страницы лабораторных работ доступны в профиле: <strong>github.com/pipqqgvy</strong>.</p>
+        </section>
     </main>
 
-    <footer>
-        <p>© Москва 2026</p>
+    <footer class="site-footer">
+        <div class="container">
+            <p>© Москва 2026 · Магазин пирсинг-украшений</p>
+        </div>
     </footer>
 
     <script src="js/script.js"></script>
