@@ -1,34 +1,211 @@
-body {
-    font-family: Arial, sans-serif;
+:root {
+    --bg-milk: #faf7f2;
+    --bg-milk-soft: #f2ece3;
+    --surface: #fffdf9;
+    --graphite-dark: #26292e;
+    --graphite-mid: #4a4f57;
+    --graphite-pastel: #7a808a;
+    --border-soft: #e2dbd0;
+    --accent-pastel: #d8dde3;
+    --accent-hover: #c5cdd6;
+}
+
+* {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    line-height: 1.6;
-    color: #222;
 }
 
-header {
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: var(--bg-milk);
+    color: var(--graphite-dark);
+    line-height: 1.65;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--graphite-dark);
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка и навигация */
+.site-header {
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border-soft);
+    padding: 16px 0;
+}
+
+.header-inner {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     gap: 20px;
-    padding: 15px 20px;
-    background: #f2f2f2;
+    flex-wrap: wrap;
 }
 
-nav a {
-    margin-right: 15px;
-    text-decoration: none;
-    color: #0645ad;
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--graphite-dark);
 }
 
+.brand img {
+    border-radius: 10px;
+    object-fit: cover;
+    border: 1px solid var(--border-soft);
+}
+
+.nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    padding: 8px 14px;
+    border-radius: 999px;
+    color: var(--graphite-mid);
+    background-color: transparent;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav a:hover {
+    background-color: var(--bg-milk-soft);
+    color: var(--graphite-dark);
+}
+
+.nav a.active {
+    background-color: var(--accent-pastel);
+    color: var(--graphite-dark);
+    font-weight: 500;
+}
+
+/* Основной контент */
 main {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 20px;
+    padding: 40px 0 56px;
 }
 
-footer {
+.hero,
+.page-intro {
+    background-color: var(--surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 18px;
+    padding: 32px;
+    margin-bottom: 28px;
+}
+
+h1 {
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    line-height: 1.25;
+    margin-bottom: 14px;
+    color: var(--graphite-dark);
+}
+
+h2 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+    color: var(--graphite-dark);
+}
+
+h3 {
+    font-size: 1.08rem;
+    margin-bottom: 8px;
+    color: var(--graphite-dark);
+}
+
+p {
+    margin-bottom: 12px;
+    color: var(--graphite-mid);
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 11px 20px;
+    border-radius: 12px;
+    background-color: var(--accent-pastel);
+    color: var(--graphite-dark);
+    font-weight: 500;
+    border: 1px solid var(--border-soft);
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: var(--accent-hover);
+}
+
+.section {
+    background-color: var(--bg-milk-soft);
+    border: 1px solid var(--border-soft);
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 24px;
+}
+
+/* Сетка и карточки товаров */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 18px;
+}
+
+.card {
+    background-color: var(--surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 14px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    background-color: var(--bg-milk-soft);
+}
+
+.product-card .meta {
+    font-size: 0.9rem;
+    color: var(--graphite-pastel);
+    margin-bottom: 8px;
+}
+
+.product-card .price {
+    margin-top: auto;
+    padding-top: 10px;
+    font-weight: 600;
+    color: var(--graphite-dark);
+}
+
+/* Подвал */
+.site-footer {
+    background-color: var(--surface);
+    border-top: 1px solid var(--border-soft);
+    padding: 20px 0;
     text-align: center;
-    padding: 15px;
-    background: #f2f2f2;
-    font-size: 14px;
+    font-size: 0.92rem;
+    color: var(--graphite-pastel);
 }
